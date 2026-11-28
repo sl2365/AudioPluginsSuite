@@ -38,6 +38,6 @@ Pointer mappings can be saved and even shared. Create a map for a plugin and it 
   <SPSProgramReport>https://www.portablefreeware.com/forums/viewtopic.php?t=26861</SPSProgramReport>
   <VirusTotalResult>
     <Permalink>https://www.virustotal.com/gui/file/3b4f47b01858f7e0b14a3b5b0f1e88d50ed34958faa5b5cfba0f6f9edfb335df/detection/f-3b4f47b01858f7e0b14a3b5b0f1e88d50ed34958faa5b5cfba0f6f9edfb335df-1795189989</Permalink>
-    <DetectionRatio>0/63</DetectionRatio>
+    <DetectionRatio>0/64</DetectionRatio>
   </VirusTotalResult>
 </SPSSchema>
