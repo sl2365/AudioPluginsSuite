@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SPSSchema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://spsconsortium.net/schema/SPS.xsd">
   <ProgramName>Dynamis</ProgramName>
-  <Version>1.30.10</Version>
-  <ReleaseDate>2026-12-26</ReleaseDate>
+  <Version>1.31.2</Version>
+  <ReleaseDate>2026-12-28</ReleaseDate>
   <Category>Audio - Synthesizers</Category>
   <Description>Dynamis is a multi-compressor by sl23 for the Dead Channel Audio plugin suite.</Description>
   <License>Free for personal use</License>
@@ -20,14 +20,14 @@
   <CleanUpdate>false</CleanUpdate>
   <BuiltInUpdater>false</BuiltInUpdater>
   <DownloadUrl>https://github.com/sl2365/Dynamis/releases/latest/download/Dynamis.rar</DownloadUrl>
-  <DownloadSizeKb>6783</DownloadSizeKb>
-  <PackageHash>68c896f1d05336328886818a687efc08a9c161a803deeaee47d1d945f86bc8d1</PackageHash>
+  <DownloadSizeKb>6793</DownloadSizeKb>
+  <PackageHash>84013a844c026fee8c10cee39f9b2cf2190b3e032d2fdbbfb62e224b2afe5de3</PackageHash>
   <ProgramIconBase64>iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAOvAAADrwBlbxySQAAAnxJREFUOE99k9tLk2Ecx58LL4uCoIugiyAoKBIvBoXFwGBgIBkUXQRCB+kiiFrQTUFGEEUgFcEoNdxrh22vbnPWtrLWSDc3X3XObe/rDu6UbrkDw0N3g288j++7hpV/wIfv4ff9EUIImer81SBcWdP6L66K3o5KdexCCe7zBXw9m8do+yKcbVl8bE3BpklULS0xkVdLtwzN4QbKyvC63X9pFd6OCraAYWmJYVAtwdAcxrujc/YBVaCBMGUZDulWkHatQ3hUZPBsbxGSrYyIpYiwtYBpLgfjCQZjQBWAvknQEtk2PJfLSDrXmHKIKyHrXcXk8zyGNQmYT0bBq0U4bsYwZ80xuL9JQN8Rn0iUzOKbFXhuL+Nz+yIipjISXyoY1sSZ7SD/E/YbMbw9FoT76QLsdyIUxqtD3ipRMsdtK3LmDCRrCWFzoZY5OJhH0JIDp5qBXiVAMKUpDN3BMRClsKitAkdbhhVGM4eGlsGrJRiPhxHglzAz+IPZ7m30YdKUYvCL/W4Qpe25gRJc17OsbaFnCWl/RWkb8e9FTPQn0dfoA3d6EuP6GIOf7XOBKKdynEsj6iyzwqjtkc75WtvWayGW+eVhD4ShFHpPjTO4e+8oSP2dv91NQ3IUMHJ1nhWmtE1tc2f8mDKnMNwVqMFP9jhBNo+Eb43A9zoD8VNeORVmP2QxzsXRo/mjTOHHu+0g8jzrF8aUp00Z5VTwGRdqmevhh7tGqoRuezNMlTdO5YHuwBgmDIl/wXiw0yoSXi1pN8NU2f8+Cb9xgcFeQ/xveIcV97dbtIR+lfwYNVgZyX9sy7DZfm/b0MZH0q/qbxK0dNt0nlvAVWqbKnfJ8G/KEbqf6aOcrgAAAABJRU5ErkJggg==</ProgramIconBase64>
   <SPSPublisherName>sl23</SPSPublisherName>
   <SPSLicense>CC Attribution-NoDerivatives 4.0 International</SPSLicense>
   <SPSProgramReport>https://www.kvraudio.com/forum/viewtopic.php?t=636963</SPSProgramReport>
   <VirusTotalResult>
-    <Permalink>https://www.virustotal.com/gui/file/68c896f1d05336328886818a687efc08a9c161a803deeaee47d1d945f86bc8d1/detection/f-68c896f1d05336328886818a687efc08a9c161a803deeaee47d1d945f86bc8d1-1798298246</Permalink>
+    <Permalink>https://www.virustotal.com/gui/file/84013a844c026fee8c10cee39f9b2cf2190b3e032d2fdbbfb62e224b2afe5de3/detection/f-84013a844c026fee8c10cee39f9b2cf2190b3e032d2fdbbfb62e224b2afe5de3-1798493270</Permalink>
     <DetectionRatio>0/65</DetectionRatio>
   </VirusTotalResult>
 </SPSSchema>
